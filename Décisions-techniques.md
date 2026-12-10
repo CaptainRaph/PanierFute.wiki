@@ -63,6 +63,14 @@ Chaque choix ci-dessous répond à une contrainte du projet : un site gratuit à
 - **Choix** : le classement par catégorie repose sur une courte liste de mots et d'abréviations fréquents. Un libellé inconnu reçoit la catégorie « Autre ».
 - **Pourquoi** : couvrir toutes les abréviations de toutes les enseignes est impossible. Une piste d'amélioration serait de confier cette interprétation à un modèle de langage, mais cela demanderait un serveur pour protéger la clé d'API.
 
+### L'ordre du dictionnaire fait la priorité
+- **Choix** : quand un libellé contient des mots de deux catégories, la première catégorie du dictionnaire l'emporte. Les produits d'usage ou transformés (maison, hygiène, boissons, collations…) passent avant les ingrédients bruts (fruits et légumes, viandes…).
+- **Pourquoi** : « JUS ORANGE » est une boisson et non un fruit, « SAVON VAISSELLE » va dans la maison et non dans l'hygiène. Réordonner la liste a suffi, sans ajouter de règle ni de mot. Des tests fixent ces cas.
+
+### Des tickets imprimés pour la démonstration
+- **Choix** : des tickets d'exemple avaient été intégrés à l'application (un bouton pour les lire sans photo). Ils ont été retirés : pour la démonstration et les tests d'utilisabilité, on imprime ces tickets et on les photographie.
+- **Pourquoi** : avec un bouton d'exemple, les participants auraient évité l'étape la plus risquée, la photo. Un ticket imprimé teste le vrai parcours, et un vrai ticket de magasin montre honnêtement les limites de l'OCR.
+
 ## React
 
 ### Un hook partagé pour charger les données

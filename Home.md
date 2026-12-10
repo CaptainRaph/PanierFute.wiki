@@ -12,9 +12,10 @@ Projet libre du cours 8WEB101 (UQAC, automne 2026), réalisé par Maëlan Jahier
 | Page | Contenu |
 | --- | --- |
 | [[Décisions techniques]] | Les choix d'architecture et de code, et pourquoi |
-| [[Choix de React]] | React comparé aux alternatives (Vue, Angular, JavaScript sans framework) |
 | [[Journal de bord]] | Les grandes étapes du projet, datées |
 | [[Tests d'utilisabilité]] | Plan du test du 10 décembre, puis résultats |
+
+À venir : une page **Choix de React**, qui compare React à Vue, Angular et JavaScript sans framework (support de la vidéo).
 
 ## En une image
 
